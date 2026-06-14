@@ -1,0 +1,12 @@
+openai
+langchain-openai
+sentence-transformers
+langgraph
+langchain-core
+qdrant-client
+fastapi
+uvicorn[standard]
+nltk
+pydantic
+python-dotenv
+httpx
